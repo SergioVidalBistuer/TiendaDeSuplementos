@@ -1,0 +1,7 @@
+{
+    "require": {
+        "dompdf/dompdf": "^3.1",
+        "pagerfanta/pagerfanta": "^3.8",
+        "stefangabos/zebra_pagination": "^2.4"
+    }
+}
